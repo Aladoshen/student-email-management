@@ -1,0 +1,8 @@
+# Generated daily email summaries (never commit personal emails!)
+important_emails_*.txt
+
+# Logs & local environment
+*.log
+.env
+.env.*
+local_config.*
